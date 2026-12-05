@@ -10,7 +10,7 @@ spec:
   source:
     repoURL: https://charts.bitnami.com/bitnami
     chart: redis
-    targetRevision: "28.3.17"
+    targetRevision: "28.3.18"
     helm:
       valuesObject:
         commonLabels:
