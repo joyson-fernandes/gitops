@@ -1,6 +1,6 @@
 dependencies:
 - name: langfuse
   repository: oci://ghcr.io/langfuse/langfuse-k8s/charts
-  version: 2.4.0
-digest: sha256:231ce5b5014725be811898026917a5e877870c9f5aeac1589bc5059a8899176b
-generated: "2026-12-08T23:32:36.034834654Z"
+  version: 2.4.1
+digest: sha256:33f16ec43e4dd24638cef2da5d15b01fd193547238e6ddd886dc67737dc0cea8
+generated: "2026-12-14T16:54:58.207762593Z"
